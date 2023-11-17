@@ -1,0 +1,1 @@
+Leçons du tournant 1983 de la rigueur et du quinquennat de F. Hollande
