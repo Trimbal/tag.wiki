@@ -1,0 +1,1 @@
+Voilà maintenant, plus de vingt ans que le nouveau siècle a débuté sous des auspices quelque peu désarçonnant. Et moi, comment je me situe. Il y a des cycles dans ma vie. 
