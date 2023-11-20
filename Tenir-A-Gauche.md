@@ -1,1 +1,1 @@
-Leçons du tournant 1983 de la rigueur et du quinquennat de F. Hollande
+Leçons du tournant 1983 de la rigueur et du quinquennat de F. Hollande. J'avais écrit un programme présidentiel. Je voyais venir la guerre. Renforcement des capacités militaires. Le côté médical. En prévision de la pandémie. L'accent avait été mis beaucoup moins sur les risques climatiques. 
