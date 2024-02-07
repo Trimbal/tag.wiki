@@ -1,1 +1,0 @@
-Voilà maintenant, plus de vingt ans que le nouveau siècle a débuté sous des auspices quelque peu désarçonnant. Et moi, comment je me situe. Il y a des cycles dans ma vie. Des cycles : 1990 à 1996. 2018 à 2021. 2008 à 2014. 1999 à 2007. 1978 à 1981. 1987 à 1990. Cela revient de manière lancinante et récurrente. Il y avait la lucarne du petit écran. 
