@@ -4,4 +4,4 @@ Je dresse le constat d'une France éclatée, atomisée, émiettée et désunie. 
 
 Il faut réconcilier la France avec elle-même. Cela passe par un travail sérieux d'introspection, de retour sur soi, en s'extrayant des contingences extérieures. Théorie d'une réunion d'ensembles à intersections multiples.   
 
-Quels signifiants, pour la France, vingt et unième ? Libéralité, socialité dans une nation qui vise l'émancipation.        
+Quels signifiants, pour la France, vingt et unième ? Libéralité, socialité dans une nation qui vise à l'émancipation.        
