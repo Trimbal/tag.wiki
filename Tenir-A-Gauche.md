@@ -1,1 +1,1 @@
-Expectative. 
+Expectative. La contrepartie de l'hyper-centre ce sont les hyper-extrêmes. 
