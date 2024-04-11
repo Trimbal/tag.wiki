@@ -3,7 +3,7 @@
 
 
 Marius Trimbal  
-Candidat un-possible à l’élection présidentielle du printemps 2032 sous l’étiquette :  		Tenir A Gauche 
+Candidat un-possible à l’élection présidentielle sous l’étiquette :  		Tenir A Gauche 
 ‘ La vie est invention ou rien du tout ‘
   				( Henri Bergson, L’évolution créatrice )
  
