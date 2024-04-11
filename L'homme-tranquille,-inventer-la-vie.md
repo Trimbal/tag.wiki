@@ -138,8 +138,7 @@ Institutions
 -Sextennat à la place du quinquennat, renouvelable une fois
 C’est une idée qui m’est venue, à la suite des quinquennats de Sarkozy et de Hollande. Nul des deux ne fut en situation. La durée est trop courte. Le septennat était trop long, le sextennat représente donc un juste milieu. Le mandat de six ans est celui du maire et d’autres démocraties à tradition régalienne (la fédération de Russie avant la dérive autocrate de Poutine). 
    
-
-    Le rôle du Premier Ministre est absolument à renforcer. Il n’est pas un simple collaborateur comme l’avait voulu Sarkozy avec Fillon. Il doit jouir d’une certaine indépendance et éventuellement servir de fusible. 
+    Le rôle du Premier Ministre est absolument à renforcer. Il n’est pas un simple collaborateur comme l’avait voulu Sarkozy avec Fillon ou le promeut Hollande. Il doit jouir d’une certaine indépendance et éventuellement servir de fusible. 
 
     Il faut que le Président soit en retrait de la politique du quotidien, en quelque sorte, tout en ayant des rapports directs avec le peuple d’où il tire sa légitimité, de manière à jouer un rôle d’arbitre, au-dessus de la mêlée.
 
@@ -148,7 +147,8 @@ C’est une idée qui m’est venue, à la suite des quinquennats de Sarkozy et 
 
 
 
--Quadriennat pour les députés 
+-Quadriennat pour les député.es
+ 
 Il s’agit de dé-corréler les durées présidentielle et législative. Chaque pouvoir a son autonomie et pourquoi pas la cohabitation, qui permet de redonner au Président son statut d’arbitre, au- dessus des partis et des clivages partisans. 
 
 -Référendum pour instituer le référendum avec radio bouton ou case à cocher (donc possibilité de plus de deux choix). 
