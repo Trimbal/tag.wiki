@@ -138,12 +138,11 @@ Institutions
 -Sextennat à la place du quinquennat, renouvelable une fois
 C’est une idée qui m’est venue, à la suite des quinquennats de Sarkozy et de Hollande. Nul des deux ne fut en situation. La durée est trop courte. Le septennat était trop long, le sextennat représente donc un juste milieu. Le mandat de six ans est celui du maire et d’autres démocraties à tradition régalienne (la fédération de Russie avant la dérive autocrate de Poutine). 
    
-    Le rôle du Premier Ministre est absolument à renforcer. Il n’est pas un simple collaborateur comme l’avait voulu Sarkozy avec Fillon ou le promeut Hollande. Il doit jouir d’une certaine indépendance et éventuellement servir de fusible. 
+   Le rôle du Premier Ministre est absolument à renforcer. Il n’est pas un simple collaborateur comme l’avait voulu Sarkozy avec Fillon ou le promeut Hollande. Il doit jouir d’une certaine indépendance et éventuellement servir de fusible. 
 
-    Il faut que le Président soit en retrait de la politique du quotidien, en quelque sorte, tout en ayant des rapports directs avec le peuple d’où il tire sa légitimité, de manière à jouer un rôle d’arbitre, au-dessus de la mêlée.
+Il faut que le Président soit en retrait de la politique du quotidien, en quelque sorte, tout en ayant des rapports directs avec le peuple d’où il tire sa légitimité, de manière à jouer un rôle d’arbitre, au-dessus de la mêlée.
 
-    Dans, ce contexte, les cohabitations ne doivent pas servir de repoussoir, elles peuvent se révéler utiles.  
-
+Dans, ce contexte, les cohabitations ne doivent pas servir de repoussoir, elles peuvent se révéler utiles.  
 
 
 
