@@ -5,7 +5,10 @@ Il s’en suivra un long cheminement ontologique d’interrogation sur le pouvoi
 
 A 60 ans, aube de la vieillesse, mon inconscient transférentiel résout enfin le dilemme entre pouvoir et savoir en expulsant de mon noyau psychique, le signifiant politicien qui a marqué toutes les périodes de mon existence et son signifié sous-jacent, idéaliste et impossible dans mon cas, de la conquête et de l’exercice du pouvoir.
 
- 	Il était présent à chacune de mes crises. Je garde sa forme purifiée de la citoyenneté comme cause du désir, facultative et secondaire eu égard à mes priorités existentielles, mais nécessaire en tant que comète extra-lointaine sujette à apparitions cycliques puis éclipses à travers le calendrier électoral de la démocratie française. 
+ 	
+
+Il était présent à chacune de mes crises. Je garde sa forme purifiée de la citoyenneté comme cause du désir, facultative et secondaire eu égard à mes priorités existentielles, mais nécessaire en tant que comète extra-lointaine sujette à apparitions cycliques puis éclipses à travers le calendrier électoral de la démocratie française. 
+
 A l’occasion de cette opération chirurgicale d’extraction d’objet cause du désir (a) depuis l’organisme des signifiants, d’amputation d’un corps étranger à ma nouvelle matrice psychique, de castration symbolique, je peux fonder rétroactivement, en analysant mes déboires passés, le mathème de la puissance de toute organisation dont la maximisation dépend d’une bonne relation entre ses membres.
 
      PO = s(O ) x ∑ ( Rij / |ai - aj |² ) 
