@@ -1,4 +1,4 @@
-La France : une, plurielle et universelle :
+La France : une, plurielle et universelle : Unique ! 
 
 Voilà maintenant, plus de vingt ans que le nouveau siècle a débuté. Certains mots sont usés : socialisme et libéralisme. La physionomie du monde n'a pas tant changé en 80 ans. Qu'est-ce que la France ? Un passé, une histoire et issu : un avenir. Quels sont nos amis ? Avons-nous réellement de vrais ennemis ? Quelles sont nos valeurs et notre destin ? Pour les nôtres, avec nos compatriotes. Ne perdons nous pas trop de temps ? Une sorte d'alanguissement dans ce deuxième quinquennat. Redynamiser les énergies ? Réunifier le territoire ? Renforcer les solidarités ? Allier modernité et traditions. France à nouveau : douce et en vérité. Une incarnation. Nos valeurs éternelles et intrinsèques. La France, au delà des mots et des concepts, demeurent des sensations, des sentiments, une poésie autour d'une géographie unique et des femmes et hommes de cœur. Que voulons-nous ? Et autour de nous. Avec nos partenaires. Une organisation, un partenariat européen d'états nations. Géopolitique de blocs.
 
