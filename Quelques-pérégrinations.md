@@ -1,0 +1,1 @@
+Dans cette ouate de village, je croise une poétesse. Je fais pause de technicité. C'est tout à fait éclairant, cette allégorie de la genèse. et même doux dialogue respectueux, contradictoire.   
