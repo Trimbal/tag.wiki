@@ -50,7 +50,7 @@ Ne pas céder sur son désir. Tel est l’enseignement crucial et ultime de Laca
 Vouloir, ce que l’on désire, est l’autre aphorisme qui traduit sa réalisation. 
 Ou l’inconscient, le destin c’est le, la politique pour résumer la conclusion d’une analyse de plus de quarante ans. 
 Me voici candidat sans troupe, inconnu au bataillon, devant le peuple Français, conforme en cela à la lettre et à l’esprit de la constitution du 4 Octobre 1958. 
-Ce qui suit sont ma profession de foi puis mon programme résumé pour l’élection présidentielle de ## 2027##  et enfin un petit conte de science-fiction que m’inspire l’aube de ce nouveau millénaire. 
+Ce qui suit sont ma profession de foi puis mon programme résumé pour l’élection présidentielle de **2027 ** et enfin un petit conte de science-fiction que m’inspire l’aube de ce nouveau millénaire. 
 Profession de foi 
 Le vingtième siècle s'annonçait prometteur, l'actuel beaucoup moins mais qui sait s'il ne réservera pas de belles surprises, telle cette économie collaborative issue des innovations du numérique ? 
 
