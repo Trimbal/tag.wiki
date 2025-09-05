@@ -3,7 +3,7 @@
 
 
 Marius Trimbal  
-Candidat un-possible à l’élection présidentielle de ## 2027 ## sous l’étiquette :  		Tenir A Gauche 
+Candidat un-possible à l’élection présidentielle de **_**2027**_** sous l’étiquette :  		Tenir A Gauche 
 ‘ La vie est invention ou rien du tout ‘
   				( Henri Bergson, L’évolution créatrice )
  
