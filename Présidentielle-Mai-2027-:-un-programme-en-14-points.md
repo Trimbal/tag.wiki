@@ -30,4 +30,8 @@
 
 # Monde # 
 
-1. Reconnaissance et criminel de la France pour le péché odieux et criminel de la colonisation : actes de repentances, commémorations 
+1. Reconnaissance et criminel de la France pour le péché odieux et criminel de la colonisation, notamment pour la nation amie de l'Algérie  : actes de repentance, commémorations, dédommagements financiers, avantages, compensations, accords, coopérations renforcées pour tous les peuples anciennement colonisés 
+
+2. Création d'un seul Etat laique et multi-confessionnel de la Palestine, de la bande de gaza au Jourdain ( terre trois fois sainte ) 
+
+3. Désarmement générale de la planète, paix universelle ( projet de constitution universelle, basé sur les écrits d'Emmanuel Kant ) 
