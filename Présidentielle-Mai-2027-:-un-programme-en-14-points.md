@@ -14,9 +14,20 @@
 
 7. Interdiction du RN ( parti de la N : Haine ) et de Reconquête, ainsi que de tout parti raciste, antisémite ou islamophobe. Condamnation ferme de tout propos, écrit raciste, antisémite ou islamophobe. 
 
+8. Indépendance totale de la Nation libre et indépendante de la Corse, Nation amie de la France : accords militaires et partenariat économique 
+
+9. Idem pour la Nouvelle Calédonie : accords militaires et partenariats économiques 
+
+10. Reconnaissance par la république Française du génocide révolutionnaire Vendéen : cérémonies, commémorations 
+
 
 # Europe # 
 
 1. L'UE devient la FEN : Fédération d'Etats Nations ( sans critère géographique, ou pas seulement ... : conditions d'adhésion : démocratie, droits de la femme et de l'homme, économie saine sans corruption. ) 
 
+2. Critère unique de convergence économique pour la monnaie unique de l'Euro : c'est la règle unique de dette maximale nationale comprise entre 
+60% et 120% du PIB
 
+# Monde # 
+
+1. Reconnaissance et criminel de la France pour le péché odieux et criminel de la colonisation : actes de repentances, commémorations 
