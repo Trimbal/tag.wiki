@@ -30,8 +30,8 @@
 
 # Monde # 
 
-1. Reconnaissance et criminel de la France pour le péché odieux et criminel de la colonisation, notamment pour la nation amie de l'Algérie  : actes de repentance, commémorations, dédommagements financiers, avantages, compensations, accords, coopérations renforcées pour tous les peuples anciennement colonisés 
+1. Reconnaissance par la Nation Française de son péché odieux et criminel de la colonisation, notamment pour la nation amie de l'Algérie  : actes de repentance, commémorations, dédommagements financiers, avantages, compensations, accords, coopérations renforcées pour tous les peuples anciennement colonisés 
 
-2. Création d'un seul Etat laique et multi-confessionnel de la Palestine, de la bande de gaza au Jourdain ( terre trois fois sainte ) 
+2. Création d'un seul Etat laique et multi-confessionnel de la République Fédérale de Palestine, de la bande de Gaza au Jourdain ( terre trois fois sainte, sans qu'aucune de ces trois religions monothéistes et d'inspiration abrahamique ne puisse s'arroger un quelconque droit de supériorité ou de prééminence ) 
 
-3. Désarmement générale de la planète, paix universelle ( projet de constitution universelle, basé sur les écrits d'Emmanuel Kant ) 
+3. Désarmement générale de la planète, paix universelle ( projet de constitution universelle, basé sur les écrits d'Emmanuel Kant ) . Pour cela, dès qu'élu, j'entreprends un voyage d'un mois : avec une première visite au Vatican , puis avec Léon XIV , je me rends à Téhéran pour dialoguer avec le guide suprême Al Khameini , puis direction la Chine, la Russie et la Turquie, enfin Israel et signature d'un accord de paix entre toutes ce nations et les USA, qui me rejoignent à Jérusalem, devant le mur des lamentations. 
