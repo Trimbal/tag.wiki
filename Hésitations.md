@@ -1,0 +1,1 @@
+C'est une nouvelle page. J'ai eu l'impression d'être trop catégorisé, étiqueté. Comment y échapper ? Ces molécules. C'est une manière de regard favorable. Il vaut mieux. Je voudrais un retour analytique. Mais, avant tout. Mon sinthome. Correctement nommé : le mythe errant. C'est dit. Pas de castration symbolique. D'où les médicaments. 
